@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="cogiles_banner.png" alt="COGILES - Colored Graph Input Line Entry System" width="800">
+  <img src="https://raw.githubusercontent.com/the16thpythonist/cogiles/main/cogiles_banner.png" alt="COGILES - Colored Graph Input Line Entry System" width="800">
 </p>
 
 <p align="center">
@@ -60,7 +60,7 @@ fig.savefig("my_graph.png")
 ## 🧩 Examples
 
 <p align="center">
-  <img src="docs/examples.png" alt="COGILES example graphs" width="800">
+  <img src="https://raw.githubusercontent.com/the16thpythonist/cogiles/main/docs/examples.png" alt="COGILES example graphs" width="800">
 </p>
 
 **Star** — `R(G)(B)(Y)`: Red center connected to green, blue, and yellow.
