@@ -15,6 +15,7 @@ Usage::
 
 from cogiles.parser import parse
 from cogiles.encoder import encode
+from cogiles.fingerprint import fingerprint, FingerprintGenerator, jaccard_similarity
 from cogiles.visualization import draw
 from cogiles.errors import CogilesParseError, CogilesEncodeError
 from cogiles.colors import COLORS
@@ -23,6 +24,9 @@ from cogiles.utils import get_version
 __all__ = [
     "parse",
     "encode",
+    "fingerprint",
+    "FingerprintGenerator",
+    "jaccard_similarity",
     "draw",
     "CogilesParseError",
     "CogilesEncodeError",
